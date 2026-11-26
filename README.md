@@ -19,17 +19,11 @@ The platform is structured around three user roles:
 - **Service Partner Workflow:** Request handling and coordination.
 - **Admin Dashboard:** Centralised request management.
 
-## Project Presentation
+## Project Documentation
 
-Explore the complete project case study:
+Explore the complete project presentation and case study:
 
 [View TripRescue Project PDF](Documentation/TripRescue_Project_Case_Study.pdf)
-
-## Product Demo
-
-Watch the application walkthrough:
-
-[Watch TripRescue Demo](ADD_YOUR_VIDEO_LINK_HERE)
 
 ## Project Focus
 
@@ -41,10 +35,10 @@ Watch the application walkthrough:
 
 ## Project Information
 
-**Project:** TripRescue  
-**Category:** Travel Technology  
-**Type:** Independent Portfolio Project  
-**Status:** MVP
+- **Project:** TripRescue
+- **Category:** Travel Technology
+- **Type:** Independent Portfolio Project
+- **Status:** MVP
 
 ---
 
