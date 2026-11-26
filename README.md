@@ -23,7 +23,7 @@ The platform is structured around three user roles:
 
 Explore the complete project presentation and case study:
 
-[View TripRescue Project PDF](Documentation/TripRescue_Project_Case_Study.pdf)
+[View TripRescue Project PDF](https://github.com/shreyasdatalab-dotcom/TripRescuee/blob/main/TripRescue_LinkedIn_Carousel.pdf)
 
 ## Project Focus
 
